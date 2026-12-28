@@ -1,36 +1,6 @@
 [
   {
     "name": "Server",
-    "ip": "http://127.0.0.1:8080",
-    "port": 53312,
-    "banners": [
-      {
-        "src": "https://raw.githubusercontent.com/Meinerieve/mhf-launcher-ui/main/banners/1.jpg",
-        "url": "https://discord.com"
-      },
-      {
-        "src": "https://raw.githubusercontent.com/Meinerieve/mhf-launcher-ui/main/banners/2.jpg",
-        "url": "https://github.com"
-      },
-      {
-        "src": "https://raw.githubusercontent.com/Meinerieve/mhf-launcher-ui/main/banners/3.jpg",
-        "url": "https://discord.com"
-      },
-      {
-        "src": "https://raw.githubusercontent.com/Meinerieve/mhf-launcher-ui/main/banners/4.jpg",
-        "url": "https://discord.com"
-      },
-      {
-        "src": "https://raw.githubusercontent.com/Meinerieve/mhf-launcher-ui/main/banners/5.jpg",
-        "url": "https://discord.com"
-      }
-    ],
-    "links": [
-      {
-        "name": "Discord",
-        "icon": "discord",
-        "url": "https://discord.com"
-      }
-    ]
+    "url": "http://127.0.0.1:8080"
   }
 ]
