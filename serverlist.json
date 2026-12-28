@@ -1,5 +1,8 @@
 [
   {
+    "name": "Server",
+    "ip": "127.0.0.1",
+    "port": 53312,
     "banners": [
       {
         "src": "https://raw.githubusercontent.com/Meinerieve/mhf-launcher-ui/main/banners/1.jpg",
